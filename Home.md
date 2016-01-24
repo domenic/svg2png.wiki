@@ -1,0 +1,1 @@
+This repo is meant for people already familiar with those technologies.
