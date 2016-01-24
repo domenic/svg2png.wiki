@@ -1,1 +1,1 @@
-This repo is meant for people already familiar with those technologies.
+This repo is meant for people already familiar with Node.js and PhantomJS technologies.
